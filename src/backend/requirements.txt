@@ -1,0 +1,27 @@
+# Backend (all free / open source)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.9
+pydantic-settings>=2.5
+httpx>=0.27
+numpy>=1.26
+
+# RAG: embedded vector DB + local ONNX embeddings (no server, no API key)
+chromadb>=1.0
+fastembed>=0.4
+
+# Patient consult: dialogue dataset build (Hugging Face), web search + page text extraction
+huggingface_hub>=0.25
+pyarrow>=16
+ddgs>=9
+trafilatura>=2.0
+
+# Speech: local STT (CTranslate2 Whisper) and local TTS (Piper) with offline fallback
+faster-whisper>=1.1
+av>=14,<17          # newer PyAV releases break faster-whisper's audio decoding
+piper-tts>=1.2
+pyttsx3>=2.90; sys_platform == "win32"
+
+# Tests
+pytest>=8.0

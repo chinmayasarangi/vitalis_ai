@@ -1,0 +1,15 @@
+{
+  "active": "laptop",
+  "profiles": {
+    "laptop": {
+      "device": "",
+      "threshold": 500,
+      "server": "http://localhost:8000"
+    },
+    "pi": {
+      "device": "USB",
+      "threshold": 500,
+      "server": "http://Chinmay.local:8000"
+    }
+  }
+}
